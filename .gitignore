@@ -1,0 +1,14 @@
+.env
+backend/.env
+backend/app/data/*
+!backend/app/data/.gitkeep
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+.python-version
